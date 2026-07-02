@@ -1,0 +1,63 @@
+# Python >= communication.6.8
+
+# Web Framework
+streamlit
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+SQLAlchemy>=2.0
+flask
+flask-cors
+
+# Data Models & Validation
+pydantic>=2.0
+
+# Core LangChain Framework
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-deepseek
+langchain-openai
+langgraph
+langchain-classic
+langchain-text-splitters
+
+# LLM & Embedding Providers
+dashscope
+
+# Document Loaders & Parsers
+unstructured
+pypdf
+openpyxl
+docx2txt
+xlrd>=2.0.1
+
+# Environment Variables
+python-dotenv
+
+# Vector Database Client
+chromadb
+
+# Retrieval & Ranking
+rank_bm25
+sentence-transformers
+langchain-tavily
+tavily-python
+
+# HTTP Clients
+httpx
+requests
+
+# Numerical & Text Utilities
+numpy
+pandas
+accelerate
+thefuzz[speedup]
+python-Levenshtein
+tqdm
+
+# Document Authoring
+python-docx
+pymupdf

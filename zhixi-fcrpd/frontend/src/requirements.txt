@@ -1,0 +1,18 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+Werkzeug==2.3.7
+python-dotenv==1.0.0
+gunicorn==21.2.0
+
+# 可选依赖，根据您的实际需求添加
+# pandas==2.1.0              # 数据处理
+# numpy==1.24.3              # 数值计算
+# requests==2.31.0           # HTTP请求
+# python-docx==0.8.11        # DOCX文档处理
+# PyPDF2==3.0.1              # PDF文档处理
+# openai==0.28.0             # OpenAI API（如果使用）
+# transformers==4.33.0       # Hugging Face Transformers（如果使用本地模型）
+# torch==2.0.1               # PyTorch（如果使用深度学习模型）
+# sqlalchemy==2.0.20         # 数据库ORM（如果使用数据库）
+# redis==4.6.0               # Redis缓存（如果使用）
+# celery==5.3.1              # 任务队列（如果需要异步处理）

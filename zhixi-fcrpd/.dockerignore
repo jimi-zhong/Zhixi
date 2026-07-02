@@ -1,0 +1,94 @@
+# Git相关
+.git
+.gitignore
+.gitattributes
+.gitmodules
+
+# 开发环境相关
+.vscode
+.idea
+*.swp
+*.swo
+*.swn
+*.pyc
+__pycache__
+*.pyo
+*.pyd
+*.egg-info
+*.egg
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Python虚拟环境
+venv
+env
+.venv
+
+# Node相关
+node_modules
+
+# 前端源代码（Dockerfile会先构建前端，然后只复制构建产物）
+# 排除前端源代码，避免Docker镜像过大
+frontend/src
+frontend/public
+frontend/node_modules
+frontend/.vite
+frontend/.turbo
+frontend/package-lock.json
+frontend/yarn.lock
+frontend/pnpm-lock.yaml
+
+# 前端构建产物（除了static，其他都应该排除）
+frontend/build
+frontend/dist
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 大文件
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+*.iso
+*.dmg
+*.exe
+*.msi
+*.pdf
+*.psd
+*.ai
+*.avi
+*.jar
+*.bin
+*.ppt
+*.pptx
+*.doc
+*.docx
+
+# 临时文件
+temp_uploaded_contracts/*
+temp_complaint_reports/*
+!temp_uploaded_contracts/.gitkeep
+!temp_complaint_reports/.gitkeep
+
+# 文档（README.md保留，但agents.md和docs可以排除）
+agents.md
+docs
+
+# 其他不需要的文件
+.env
+.env.local
+.env.*.local
+
+# WeDrive和Temp临时目录（rule.md要求排除）
+.Temp/
+.WeDrive
+
+# 根目录的重复文件（误放的package.json）
+package.json
+package-lock.json

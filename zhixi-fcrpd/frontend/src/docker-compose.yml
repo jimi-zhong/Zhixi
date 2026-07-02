@@ -1,0 +1,64 @@
+version: '3.8'
+
+services:
+  # React前端构建
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    volumes:
+      - frontend_build:/app/dist
+
+  # Python后端服务
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - frontend_build:/app/dist
+      - ./uploads:/app/uploads
+      - .:/app
+    environment:
+      - FLASK_ENV=production
+      - FLASK_DEBUG=0
+    depends_on:
+      - frontend
+
+  # Nginx反向代理 (可选)
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - frontend_build:/usr/share/nginx/html
+    depends_on:
+      - backend
+
+  # Redis缓存 (可选)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  # PostgreSQL数据库 (可选)
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: zhixi_legal
+      POSTGRES_USER: zhixi_user
+      POSTGRES_PASSWORD: your_password_here
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  frontend_build:
+  redis_data:
+  postgres_data:

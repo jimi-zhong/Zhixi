@@ -1,0 +1,26 @@
+# 数据库和临时文件
+chroma_db_parent_child/
+.streamlit/
+temp_compare_docs/
+temp_comparison_outputs/
+temp_reviewed_contracts/
+temp_uploaded_contracts/
+temp_complaint_reports/
+temp_pay_complaint_reports/
+data/
+
+# Python 缓存
+__pycache__/
+
+# 环境变量文件
+.env
+
+# 其他
+*.pyc
+.DS_Store
+# 忽略前端依赖
+/frontend/node_modules
+node_modules/
+
+# 忽略虚拟环境
+venv/
